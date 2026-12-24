@@ -25,12 +25,10 @@ As a Semester 1 student, I am focused on mastering core foundational technologie
 ### 1. Terminal Math Solver / Calculator
 * **Description:** A command-line program built to handle arithmetic operations, demonstrating clean logic gating and error handling (such as avoiding division by zero).
 * **Concepts Covered:** Conditional statements, loops, variables, and user input validation.
-* **Repository:** *[already in]*
 
 ### 2. Basic Records Management System
 * **Description:** A text-based console application designed to simulate data storage (e.g., student grading or inventory tracking) using core file handling or array systems.
 * **Concepts Covered:** Data persistence, arrays/lists, structural design.
-* **Repository:** *[already in]*
   
 ### 3. EduFin Credit Risk Analytics & AI Decision System
 * **Description:** Analyzed 500,000 education loans worth ₹22,533.23 crore (13.79% default rate) on Databricks to identify default drivers and guide Q3 lending strategy. Built 3 interactive BI dashboards (`Portfolio Health`, `Customer Risk`, `Time Analysis`), 3 natural-language Genie AI agents, and a Random Forest risk model scoring 306,299 active loans to flag the top 100 high-risk accounts (₹1.51 crore exposure). Quantified credit policy trade-offs—proving that raising the CIBIL cutoff from 600 to 650 sacrifices ₹9.00 in loan volume for every ₹1.00 saved in defaults—to recommend preserving the 600 cutoff and deploying watchlist monitoring.
