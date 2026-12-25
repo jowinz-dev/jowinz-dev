@@ -1,4 +1,4 @@
-# Hello, I'm Owinjo Julius Moses
+ Hello, I'm Owinjo Julius Moses
 ### Aspiring Software Engineer | Computer Science Student
 
 Welcome to my professional GitHub profile! I am a passionate **Year 1, Semester 1 Computer Science student** building a solid foundation in computer science and software architecture. My long-term goal is to specialize in **Software Engineering** by my final year, creating impactful, scalable, and efficient software systems.
@@ -33,6 +33,6 @@ As a Semester 1 student, I am focused on mastering core foundational technologie
 ### 3. EduFin Credit Risk Analytics & AI Decision System
 * **Description:** Analyzed 500,000 education loans worth ₹22,533.23 crore (13.79% default rate) on Databricks to identify default drivers and guide Q3 lending strategy. Built 3 interactive BI dashboards (`Portfolio Health`, `Customer Risk`, `Time Analysis`), 3 natural-language Genie AI agents, and a Random Forest risk model scoring 306,299 active loans to flag the top 100 high-risk accounts (₹1.51 crore exposure). Quantified credit policy trade-offs—proving that raising the CIBIL cutoff from 600 to 650 sacrifices ₹9.00 in loan volume for every ₹1.00 saved in defaults—to recommend preserving the 600 cutoff and deploying watchlist monitoring.
 * **Concepts Covered:** SQL, PySpark, Machine Learning (Random Forest classification & ROC-AUC evaluation), Data Visualization (Databricks AI/BI Dashboards), Conversational AI (Databricks Genie), Financial Risk & Trade-Off Analysis.
-* **Repository:** [jowinz-dev/edufin-data-ai-analytics](https://github.com)
+* **Repository:** [jowinz-dev/edufin-data-ai-analytics](https://github.com/jowinz-dev/edufin-data-ai-analytics)
 ---
 * I have also gained the skills of data Enumeration in my first year.
